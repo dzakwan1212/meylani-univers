@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Future, Meylani ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080714;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* GALAKSI */
+
+#galaxy {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+      radial-gradient(circle at 20% 20%, #291747, transparent 40%),
+      radial-gradient(circle at 80% 70%, #171d49, transparent 45%),
+      #080714;
+}
+
+.star {
+    position: fixed;
+    background: white;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: twinkle 3s infinite ease-in-out;
+    z-index: -1;
+}
+
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.2;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.5);
+    }
+}
+
+/* UMUM */
+
+section {
+    min-height: 100vh;
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 {
+    font-size: clamp(40px, 8vw, 70px);
+    color: #e6c9ff;
+    text-shadow: 0 0 25px #9c63e8;
+}
+
+h2 {
+    color: #e6c9ff;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #d4cee9;
+    line-height: 2;
+}
+
+.subtitle {
+    color: #c7a7ff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+button {
+    padding: 13px 25px;
+    border: 1px solid #a77bdf;
+    border-radius: 30px;
+    background: rgba(130, 75, 190, 0.2);
+    color: white;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #8c52c9;
+    box-shadow: 0 0 20px #8c52c9;
+    transform: translateY(-3px);
+}
+
+.heart {
+    color: #ff9fcf;
+    font-size: 35px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+/* PEMBUKA */
+
+.hero-text {
+    max-width: 600px;
+    margin: 25px 0;
+}
+
+/* SURAT */
+
+.letter-box {
+    max-width: 650px;
+    width: 100%;
+    padding: 30px;
+    border: 1px solid #674b91;
+    border-radius: 20px;
+    background: rgba(24, 19, 44, 0.8);
+    box-shadow: 0 0 30px rgba(140, 82, 201, 0.1);
+}
+
+.letter-content {
+    display: none;
+    text-align: left;
+    margin-top: 25px;
+}
+
+.letter-content p {
+    margin-bottom: 18px;
+}
+
+/* WISHLIST */
+
+.wishlist {
+    max-width: 650px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.wish {
+    border: 1px solid #59417d;
+    background: rgba(28, 21, 49, 0.85);
+    border-radius: 15px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.wish:hover {
+    border-color: #c49aff;
+    box-shadow: 0 0 15px rgba(157, 105, 221, 0.15);
+}
+
+.wish-button {
+    width: 100%;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    text-align: left;
+    padding: 20px;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.wish-button:hover {
+    background: rgba(150, 100, 220, 0.1);
+    box-shadow: none;
+    transform: none;
+}
+
+.wish-content {
+    display: none;
+    padding: 0 20px 20px;
+    text-align: left;
+}
+
+.wish-content p {
+    font-size: 14px;
+}
+
+.wish-icon {
+    color: #e5b8ff;
+    font-size: 22px;
+}
+
+/* PENUTUP */
+
+.final {
+    background: radial-gradient(circle, #25133e, transparent 70%);
+}
+
+.final p {
+    max-width: 550px;
+    margin: 25px 0;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #827891;
+    font-size: 12px;
+}
+
+/* MUSIK */
+
+.music-btn {
+    position: fixed;
+    right: 15px;
+    bottom: 15px;
+    z-index: 10;
+}
+
+@media(max-width: 600px) {
+    .letter-box {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .wish-button {
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="galaxy"></div>
+
+<!-- PEMBUKA -->
+<section id="home">
+
+    <div class="heart">♡</div>
+
+    <p class="subtitle">
+        A LITTLE UNIVERSE MADE FOR YOU
+    </p>
+
+    <h1>For Meylani.</h1>
+
+    <p class="hero-text">
+        Di antara luasnya alam semesta,
+        aku bersyukur karena semesta mempertemukan
+        aku dengan seseorang seperti kamu.
+        <br><br>
+        Website kecil ini bukan sekadar kumpulan kata,
+        tapi sedikit bagian dari hati aku
+        yang ingin aku tunjukkan ke kamu.
+    </p>
+
+    <button onclick="scrollToSection('letter')">
+        Open My Heart ♡
+    </button>
+
+</section>
+
+<!-- SURAT CINTA -->
+<section id="letter">
+
+    <h2>A Letter From My Heart 💌</h2>
+
+    <p>
+        Ada sesuatu yang ingin aku sampaikan
+        dari hati yang paling dalam.
+    </p>
+
+    <div class="letter-box">
+
+        <div class="heart">💜</div>
+
+        <h2 style="font-size:25px;">
+            Dear Meylani,
+        </h2>
+
+        <button onclick="toggleLetter()" id="letterBtn">
+            Buka surat ini ♡
+        </button>
+
+        <div class="letter-content" id="letterContent">
+
+            <p>
+                Hai, perempuan kesayanganku.
+            </p>
+
+            <p>
+                Aku nggak tahu bagaimana cara terbaik
+                untuk menjelaskan betapa berharganya
+                kamu dalam hidup aku.
+            </p>
+
+            <p>
+                Mungkin aku bukan orang yang selalu
+                bisa memberikan hal-hal luar biasa.
+                Mungkin aku juga masih punya banyak
+                kekurangan yang harus aku perbaiki.
+            </p>
+
+            <p>
+                Tapi aku ingin kamu tahu,
+                bahwa aku selalu punya keinginan
+                untuk tumbuh menjadi seseorang
+                yang lebih baik.
+            </p>
+
+            <p>
+                Bukan hanya untuk diriku sendiri,
+                tetapi juga untuk hubungan yang
+                sedang kita bangun bersama.
+            </p>
+
+            <p>
+                Aku ingin menjadi seseorang yang
+                bisa kamu ceritakan tentang hari-harimu.
+                Seseorang yang ikut bahagia
+                ketika kamu berhasil meraih impianmu.
+            </p>
+
+            <p>
+                Dan seseorang yang tetap berusaha
+                memahami kamu ketika dunia
+                terasa tidak baik-baik saja.
+            </p>
+
+            <p>
+                Aku nggak bisa menjanjikan bahwa
+                perjalanan kita akan selalu mudah.
+                Tapi aku berharap, selama kita masih
+                saling memilih, kita bisa terus belajar,
+                bertumbuh, dan memperbaiki diri.
+            </p>
+
+            <p>
+                Terima kasih sudah hadir dalam hidup aku.
+                Terima kasih untuk setiap cerita,
+                tawa, waktu, dan kenangan
+                yang sudah kita bagi.
+            </p>
+
+            <p>
+                Kamu bukan hanya seseorang
+                yang aku sayangi hari ini.
+                Kamu adalah seseorang yang
+                ingin aku ajak melihat banyak
+                hal indah di masa depan.
+            </p>
+
+            <p>
+                I love you, Meylani.
+                More than these words could ever explain.
+            </p>
+
+            <h2 style="text-align:right; font-size:23px;">
+                With all my love,<br>
+                Your favorite person ♡
+            </h2>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WISHLIST MASA DEPAN -->
+<section id="wishlist">
+
+    <p class="subtitle">
+        OUR LITTLE DREAMS
+    </p>
+
+    <h2>Our Future Wishlist ✨</h2>
+
+    <p style="max-width:550px;">
+        Ada banyak hal sederhana yang ingin
+        aku lakukan bersama kamu.
+        <br>
+        Mungkin belum semuanya bisa sekarang,
+        tapi semoga suatu hari nanti.
+    </p>
+
+    <div class="wishlist">
+
+        <!-- WISH 1 -->
+        <div class="wish">
+
+            <button class="wish-button"
+            onclick="toggleWish(0)">
+                <span>🌅 Menikmati sunset berdua</span>
+                <span class="wish-icon">+</span>
+            </button>
+
+            <div class="wish-content">
+                <p>
+                    Aku ingin duduk di samping kamu,
+                    menikmati matahari terbenam,
+                    ngobrol tentang apa saja,
+                    dan merasa bahwa hari itu
+                    adalah salah satu hari terbaik kita.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- WISH 2 -->
+        <div class="wish">
+
+            <button class="wish-button"
+            onclick="toggleWish(1)">
+                <span>✈️ Traveling ke tempat impian</span>
+                <span class="wish-icon">+</span>
+            </button>
+
+            <div class="wish-content">
+                <p>
+                    Aku ingin pergi ke tempat-tempat
+                    baru bersama kamu.
+                    Melihat pemandangan indah,
+                    mencoba hal baru,
+                    dan membuat kenangan
+                    yang akan selalu kita ceritakan.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- WISH 3 -->
+        <div class="wish">
+
+            <button class="wish-button"
+            onclick="toggleWish(2)">
+                <span>🍜 Makan bareng tanpa terburu-buru</span>
+                <span class="wish-icon">+</span>
+            </button>
+
+            <div class="wish-content">
+                <p>
+                    Entah di restoran bagus atau
+                    tempat makan sederhana,
+                    aku ingin menikmati waktu
+                    bersama kamu.
+                    Karena yang membuatnya
+                    spesial bukan tempatnya,
+                    tapi siapa yang ada di sampingku.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- WISH 4 -->
+        <div class="wish">
+
+            <button class="wish-button"
+            onclick="toggleWish(3)">
+                <span>🎂 Merayakan setiap ulang tahun bersama</span>
+                <span class="wish-icon">+</span>
+            </button>
+
+            <div class="wish-content">
+                <p>
+                    Aku ingin terus punya kesempatan
+                    untuk mengucapkan selamat ulang tahun
+                    kepada kamu.
+                    Semoga setiap tahun kita punya
+                    cerita baru yang lebih indah.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- WISH 5 -->
+        <div class="wish">
+
+            <button class="wish-button"
+            onclick="toggleWish(4)">
+                <span>🎓 Sukses dengan impian kita masing-masing</span>
+                <span class="wish-icon">+</span>
+            </button>
+
+            <div class="wish-content">
+                <p>
+                    Aku ingin melihat kamu
+                    meraih semua impianmu.
+                    Dan aku juga ingin kamu melihat
+                    aku berhasil dengan apa
+                    yang sedang aku perjuangkan.
+                    Semoga kita bisa saling mendukung,
+                    bukan saling membatasi.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- WISH 6 -->
+        <div class="wish">
+
+            <button class="wish-button"
+            onclick="toggleWish(5)">
+                <span>🌌 Melihat langit malam bersama</span>
+                <span class="wish-icon">+</span>
+            </button>
+
+            <div class="wish-content">
+                <p>
+                    Aku ingin suatu malam
+                    kita melihat bintang bersama.
+                    Lalu aku bisa bilang,
+                    betapa bersyukurnya aku
+                    karena punya kamu di hidupku.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- WISH 7 -->
+        <div class="wish">
+
+            <button class="wish-button"
+            onclick="toggleWish(6)">
+                <span>🏡 Membangun masa depan bersama</span>
+                <span class="wish-icon">+</span>
+            </button>
+
+            <div class="wish-content">
+                <p>
+                    Aku berharap suatu hari nanti,
+                    setelah semua perjuangan kita,
+                    kita bisa membangun kehidupan
+                    yang nyaman, penuh kasih sayang,
+                    saling menghargai,
+                    dan menjadi tempat pulang
+                    bagi satu sama lain.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- WISH 8 -->
+        <div class="wish">
+
+            <button class="wish-button"
+            onclick="toggleWish(7)">
+                <span>❤️ Tetap memilih satu sama lain</span>
+                <span class="wish-icon">+</span>
+            </button>
+
+            <div class="wish-content">
+                <p>
+                    Aku ingin kita terus belajar
+                    memahami satu sama lain.
+                    Ketika ada masalah,
+                    semoga kita memilih untuk
+                    berbicara dan mencari jalan keluar.
+                    Bukan menyerah pada cerita
+                    yang masih bisa kita perjuangkan.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PENUTUP -->
+<section class="final">
+
+    <div class="heart">❤️</div>
+
+    <p class="subtitle">
+        ONE LAST THING
+    </p>
+
+    <h1 style="font-size:clamp(35px,7vw,60px);">
+        You Are My Favorite
+        Universe.
+    </h1>
+
+    <p>
+        Aku nggak tahu bagaimana bentuk
+        masa depan kita nanti.
+        <br><br>
+
+        Tapi aku tahu, ada banyak hal indah
+        yang ingin aku perjuangkan.
+        <br><br>
+
+        Semoga suatu hari nanti,
+        kita bisa melihat kembali website kecil ini
+        sambil tersenyum dan berkata:
+        <br><br>
+
+        "Ternyata banyak juga ya,
+        hal-hal yang berhasil kita wujudkan."
+    </p>
+
+    <h2 style="font-size:28px;">
+        I Love You, Meylani. ♡
+    </h2>
+
+    <p style="font-size:13px; color:#a99bbd;">
+        This little universe will always
+        have a special place for you.
+    </p>
+
+</section>
+
+<footer>
+    Made with love, just for Meylani ♡
+    <br>
+    Our story is still being written...
+</footer>
+
+<!-- MUSIK OPSIONAL -->
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()" id="musicBtn">
+    ♫ Play Music
+</button>
+
+<script>
+
+// BINTANG GALAKSI
+
+for (let i = 0; i < 120; i++) {
+
+    const star = document.createElement("div");
+
+    star.className = "star";
+
+    const size = Math.random() * 3 + 1;
+
+    star.style.width = size + "px";
+    star.style.height = size + "px";
+
+    star.style.left = Math.random() * 100 + "vw";
+    star.style.top = Math.random() * 100 + "vh";
+
+    star.style.animationDelay =
+        Math.random() * 3 + "s";
+
+    document.getElementById("galaxy")
+        .appendChild(star);
+}
+
+// NAVIGASI
+
+function scrollToSection(id) {
+
+    document.getElementById(id)
+        .scrollIntoView({
+            behavior: "smooth"
+        });
+}
+
+// SURAT CINTA
+
+function toggleLetter() {
+
+    const content =
+        document.getElementById("letterContent");
+
+    const btn =
+        document.getElementById("letterBtn");
+
+    if (content.style.display === "block") {
+
+        content.style.display = "none";
+
+        btn.innerText = "Buka surat ini ♡";
+
+    } else {
+
+        content.style.display = "block";
+
+        btn.innerText = "Tutup surat ♡";
+
+    }
+}
+
+// WISHLIST INTERAKTIF
+
+function toggleWish(index) {
+
+    const wishes =
+        document.querySelectorAll(".wish");
+
+    const content =
+        wishes[index].querySelector(".wish-content");
+
+    const icon =
+        wishes[index].querySelector(".wish-icon");
+
+    if (content.style.display === "block") {
+
+        content.style.display = "none";
+
+        icon.innerText = "+";
+
+    } else {
+
+        content.style.display = "block";
+
+        icon.innerText = "−";
+
+    }
+}
+
+// MUSIK
+
+const music =
+    document.getElementById("music");
+
+const musicBtn =
+    document.getElementById("musicBtn");
+
+function toggleMusic() {
+
+    if (music.paused) {
+
+        music.play()
+        .then(() => {
+            musicBtn.innerText = "♫ Pause Music";
+        })
+        .catch(() => {
+            musicBtn.innerText = "♫ Try Again";
+        });
+
+    } else {
+
+        music.pause();
+
+        musicBtn.innerText = "♫ Play Music";
+
+    }
+}
+
+</script>
+
+</body>
+</html>
